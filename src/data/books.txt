@@ -1,0 +1,3 @@
+B1,Introduction to Algorithms,C1,Available
+B2,Linear Algebra Done Right,C3,Available
+B3,Physics Principles,C5,Borrowed

@@ -1,0 +1,2 @@
+A1,Welcome to new semester!,2025-09-01
+A2,Exam schedule released,2025-09-15

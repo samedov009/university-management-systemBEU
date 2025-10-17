@@ -1,0 +1,5 @@
+C1,Data Structures,3,Computer Science
+C2,Algorithms,4,Computer Science
+C3,Linear Algebra,3,Mathematics
+C4,Organic Chemistry,4,Chemistry
+C5,Physics I,3,Physics

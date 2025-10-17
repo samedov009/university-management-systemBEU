@@ -1,0 +1,5 @@
+S1,Alice,Smith,alice@example.com,Computer Science
+S2,Bob,Johnson,bob@example.com,Mathematics
+S3,Charlie,Brown,charlie@example.com,Physics
+S4,Diana,White,diana@example.com,Chemistry
+S5,Ethan,Clark,ethan@example.com,Biology

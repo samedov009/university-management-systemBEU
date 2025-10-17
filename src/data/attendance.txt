@@ -1,0 +1,5 @@
+S1,C1,2025-10-01,Present
+S1,C2,2025-10-01,Absent
+S2,C3,2025-10-01,Present
+S3,C5,2025-10-01,Present
+S4,C4,2025-10-01,Present
